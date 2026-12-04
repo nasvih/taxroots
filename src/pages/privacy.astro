@@ -1,6 +1,6 @@
 ---
 import LegalPage from '../components/company/LegalPage.astro';
-import { SITE } from '../data/site';
+import { SITE, PARTNER } from '../data/site';
 const toc = [
   { id: 'who', label: 'Who we are' },
   { id: 'what', label: 'What we collect' },
@@ -16,38 +16,40 @@ const toc = [
 ];
 ---
 <LegalPage
-  title="Privacy notice"
-  h1="Privacy notice"
-  crumb="Privacy notice"
-  description="How TaxRoots Limited (CRO 828654) collects, uses, stores and protects your personal data when you ask us to review your Irish tax and claim refunds."
-  lede="What personal data we collect when you ask us to check your tax, why we need it, who sees it, how long we keep it and the rights you have under GDPR."
+  title="Privacy Policy"
+  h1="Privacy Policy"
+  crumb="Privacy Policy"
+  updated="4 December 2026"
+  description="TaxRoots Privacy Policy: how TaxRoots Limited (CRO 828654) collects, uses, shares and protects your personal data when you use our PAYE tax refund service."
+  lede="What personal data we collect when you use our tax refund service, why we need it, who sees it, how long we keep it and the rights you have under GDPR."
   toc={toc}
 >
   <h2 id="who">1. Who we are</h2>
-  <p>{SITE.legal} ("TaxRoots", "we", "us") is a private company limited by shares, registered in Ireland with the Companies Registration Office under number {SITE.cro}. We are the <strong>data controller</strong> for the personal data described in this notice.</p>
+  <p>{SITE.legal} ("TaxRoots", "we", "us") is a private company limited by shares, registered in Ireland with the Companies Registration Office under number {SITE.cro}. We are the <strong>data controller</strong> for the personal data described in this policy.</p>
   <ul>
     <li>Registered office: {SITE.address}</li>
     <li>Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
     <li>Phone: <a href={SITE.phoneHref}>{SITE.phone}</a></li>
   </ul>
   <p>We are an independent company. We are not part of, or endorsed by, the Revenue Commissioners.</p>
+  <p>TaxRoots manages customer engagement, administration, information collection, invoicing and service fee collection. The professional tax work (assessments, calculations, return preparation and Revenue submissions) is carried out by our professional services partner, <strong>{PARTNER.name}</strong> (Revenue Agent TAIN: {PARTNER.tain}), subject to your authorisation.</p>
 
   <h2 id="what">2. What we collect</h2>
-  <p>We only ask for what we need to check your tax and make a claim for you.</p>
+  <p>We only ask for what is needed to deliver the tax refund service.</p>
   <ul>
     <li><strong>Contact details:</strong> your name, email address and (if you give it) phone number.</li>
     <li><strong>Enquiry details:</strong> the service you are interested in and anything you tell us in a message or form.</li>
     <li><strong>Tax details (once you engage us):</strong> your PPS number (Personal Public Service Number), employment and pension history, tax credits, reliefs claimed and Revenue documents such as your Statement of Liability.</li>
     <li><strong>Supporting documents:</strong> for example rent receipts, medical receipts, college fee receipts or marriage details, depending on what you claim.</li>
     <li><strong>Special category data:</strong> some claims (such as medical expenses or the Incapacitated Child Tax Credit) can reveal health information. We only use it for that claim and only with your explicit consent.</li>
-    <li><strong>Technical data:</strong> basic server logs (such as IP address and browser type) kept for security. See our <a href="/cookies/">cookie policy</a>.</li>
+    <li><strong>Technical data:</strong> basic server logs (such as IP address and browser type) kept for security. See our <a href="/cookies/">Cookie Policy</a>.</li>
   </ul>
-  <p><strong>We never ask for your myAccount or ROS password.</strong> Revenue advises you not to share it, and we do not need it. You approve our agent link inside your own myAccount.</p>
+  <p><strong>We never ask for your myAccount or ROS password.</strong> Revenue advises you not to share it, and it is not needed. You authorise {PARTNER.short} as your agent inside your own myAccount.</p>
 
   <h2 id="why">3. Why we use it</h2>
   <ul>
     <li>To reply to your enquiry and tell you whether we can help.</li>
-    <li>To review your tax record for the open years and prepare and file claims with Revenue on your behalf.</li>
+    <li>To collect the information needed for your claim and pass it to {PARTNER.short}, who reviews your tax record for the open years and prepares and submits claims to Revenue on your behalf.</li>
     <li>To keep you updated on your claim and to invoice our agreed fee after Revenue pays you.</li>
     <li>To keep the records the law requires (Revenue expects agents to keep supporting documents for six years).</li>
     <li>To protect our website and systems from misuse.</li>
@@ -59,7 +61,7 @@ const toc = [
     <thead><tr><th>Purpose</th><th>Legal basis (GDPR Article 6)</th></tr></thead>
     <tbody>
       <tr><td>Answering your enquiry</td><td>Steps at your request before entering a contract (6(1)(b)), and our legitimate interest in replying (6(1)(f))</td></tr>
-      <tr><td>Reviewing your tax and making claims</td><td>Performance of our contract with you (6(1)(b))</td></tr>
+      <tr><td>Delivering the tax refund service (including sharing with {PARTNER.short})</td><td>Performance of our contract with you (6(1)(b))</td></tr>
       <tr><td>Keeping claim records for six years</td><td>Legal obligation (6(1)(c))</td></tr>
       <tr><td>Health information for a medical or incapacity claim</td><td>Your explicit consent (Article 9(2)(a))</td></tr>
       <tr><td>Website security logs</td><td>Legitimate interest (6(1)(f))</td></tr>
@@ -69,14 +71,15 @@ const toc = [
 
   <h2 id="share">5. Who we share it with</h2>
   <ul>
-    <li><strong>The Revenue Commissioners</strong>, to make your claim. This is the main reason we hold your data.</li>
+    <li><strong>{PARTNER.name}</strong> (Revenue Agent TAIN: {PARTNER.tain}), our professional services partner, which receives the information needed to carry out the professional tax work and make your claim. This is the main reason we hold your data.</li>
+    <li><strong>The Revenue Commissioners</strong>, through {PARTNER.short} as your authorised agent, to make your claim.</li>
     <li><strong>Service providers</strong> who help us run the business, such as website hosting, email and secure document storage. They act on our instructions under a written data processing agreement.</li>
     <li><strong>Professional advisers</strong> (such as our solicitor, accountant or insurer) where needed.</li>
     <li><strong>Others where the law requires it</strong>, for example a court order.</li>
   </ul>
 
   <h2 id="where">6. Where your data is stored</h2>
-  <p>This website does not store anything you type into its forms: they simply open a WhatsApp chat (or email) with your details filled in, and nothing is sent until you press send. Messages you send us on WhatsApp are processed by WhatsApp (Meta) and kept in our business account so we can handle your claim. We aim to keep data within the European Economic Area (EEA). If a provider stores data outside the EEA, we make sure suitable safeguards are in place, such as the European Commission's Standard Contractual Clauses.</p>
+  <p>This website does not store anything you type into its forms: they simply open a WhatsApp chat (or email) with your details filled in, and nothing is sent until you press send. Messages you send us on WhatsApp are processed by WhatsApp (Meta) and kept in our business account. We recommend WhatsApp for general communication only; please do not send tax documents or other sensitive details there unless we have agreed a secure way to share them. We aim to keep data within the European Economic Area (EEA). If a provider stores data outside the EEA, we make sure suitable safeguards are in place, such as the European Commission's Standard Contractual Clauses.</p>
 
   <h2 id="keep">7. How long we keep it</h2>
   <ul>
@@ -96,7 +99,7 @@ const toc = [
     <li>withdraw consent at any time, where we rely on consent.</li>
   </ul>
   <p>Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> to use any of these rights. We will reply within one month. It is free of charge.</p>
-  <p>Separately, you can remove TaxRoots as your agent in your own myAccount at any time.</p>
+  <p>Separately, you can remove {PARTNER.short} as your agent in your own myAccount at any time.</p>
 
   <h2 id="security">9. Security</h2>
   <p>We use access controls, encrypted connections (HTTPS) and secure storage to protect your data, and only people who need it to handle your claim can see it. If a data breach is likely to put you at risk, we will tell you and the Data Protection Commission as the law requires.</p>
@@ -104,6 +107,6 @@ const toc = [
   <h2 id="complain">10. Complaints to the Data Protection Commission</h2>
   <p>If you are unhappy with how we handle your data, please tell us first so we can put it right. You also have the right to complain to Ireland's supervisory authority, the <strong>Data Protection Commission</strong>, at <a href="https://www.dataprotection.ie" rel="noopener">dataprotection.ie</a>.</p>
 
-  <h2 id="changes">11. Changes to this notice</h2>
-  <p>We will update this notice if the way we use your data changes. The "last updated" date on this page shows when it last changed.</p>
+  <h2 id="changes">11. Changes to this policy</h2>
+  <p>We will update this policy if the way we use your data changes. The "last updated" date on this page shows when it last changed.</p>
 </LegalPage>

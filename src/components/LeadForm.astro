@@ -2,7 +2,7 @@
 // The one lead form. Static site: submitting opens WhatsApp with the details pre-filled (no backend).
 // Props: source = page id (e.g. "home", "service:rent-tax-credit"); compact = fewer fields; dark = on indigo band.
 import Button from './Button.astro';
-import { SERVICES, SITE } from '../data/site';
+import { SERVICES, SITE, PARTNER } from '../data/site';
 interface Props { source: string; compact?: boolean; service?: string; submit?: string }
 const { source, compact = false, service = '', submit = 'Send on WhatsApp' } = Astro.props;
 const id = 'lf-' + Math.random().toString(36).slice(2, 7);
@@ -21,12 +21,13 @@ const id = 'lf-' + Math.random().toString(36).slice(2, 7);
       </select>
     </div>
   {!compact && <div class="field"><label for={`${id}-m`}>Anything we should know? <span class="opt">(optional)</span></label><textarea id={`${id}-m`} name="message" rows="3" placeholder="e.g. I rented in Dublin for the last three years and started a new job in March."></textarea></div>}
-  <label class="consent"><input type="checkbox" name="consent" value="yes" required /> <span>I agree that TaxRoots may contact me about my claim. See our <a href="/privacy/">privacy notice</a>.</span></label>
+  <label class="consent"><input type="checkbox" name="consent" value="yes" required /> <span>I agree that TaxRoots may contact me about my enquiry and share my details with its professional services partner, {PARTNER.short}, to review it. See our <a href="/privacy/">Privacy Policy</a>.</span></label>
   <div class="foot">
     <Button type="submit" variant="green">{submit}</Button>
     <p class="status" role="status" aria-live="polite"></p>
   </div>
-  <p class="wa-note">Opens WhatsApp with your details filled in — just press send.</p>
+  <p class="wa-note">Opens WhatsApp with your details filled in — just press send. Please don’t send PPS numbers, medical details or passwords on WhatsApp.</p>
+  <p class="wa-note">{PARTNER.disclosure}</p>
 </form>
 
 <style>

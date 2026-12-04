@@ -1,7 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import Button from './Button.astro';
-import { SITE, FOOTER, CTA, OFFICES } from '../data/site';
+import { SITE, FOOTER, CTA, OFFICES, PARTNER } from '../data/site';
 const year = new Date().getFullYear();
 ---
 <footer class="ftr">
@@ -10,10 +10,11 @@ const year = new Date().getFullYear();
       <div class="top">
         <div class="say">
           <h2 class="split">Let's get your <span class="hl">money back.</span></h2>
-          <p class="rv">Four years of unclaimed tax credits and reliefs could be sitting with Revenue right now. We find them, file them and keep you posted.</p>
+          <p class="rv">Four years of unclaimed tax credits and reliefs could be sitting with Revenue right now. TaxRoots coordinates your claim, and our professional services partner reviews and submits it.</p>
           <div class="btns rv" data-delay="120">
             <Button href={CTA.href} variant="green">{CTA.label}</Button>
           </div>
+          <p class="disc rv">{PARTNER.disclosure}</p>
         </div>
         <div class="offs stg" aria-label="Dublin and Cork">
           {OFFICES.map((o) => (
@@ -30,7 +31,11 @@ const year = new Date().getFullYear();
       </div>
       <div class="bottom">
         <Logo tone="dark" height={58} />
-        <p class="legal">{SITE.legal}. Registered in Ireland, CRO {SITE.cro}. VAT no. {SITE.vat}.<br />Independent of Revenue. General information only, not personal tax advice.</p>
+        <div class="legal">
+          <p>{SITE.legal} | Registered in Ireland | CRO No. {SITE.cro} | VAT No. {SITE.vat}.<br />Registered office: {SITE.address}. <a href={`mailto:${SITE.email}`}>{SITE.email}</a> · <a href={SITE.phoneHref}>{SITE.phone}</a></p>
+          <p>{PARTNER.footer}</p>
+          <p>Independent of Revenue. Website information is general and does not constitute personal tax advice.</p>
+        </div>
         <ul class="lg">
           {FOOTER.legal.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
           <li><span>© {year} {SITE.legal}</span></li>
@@ -58,6 +63,7 @@ const year = new Date().getFullYear();
   .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:end;padding-bottom:clamp(40px,5vw,72px);border-bottom:1px solid var(--line-dark)}
   .say h2{font-size:var(--fs-display);line-height:1.04;letter-spacing:-.03em;margin-bottom:var(--s5)}
   .say p{max-width:46ch;margin-bottom:var(--s6)}
+  .say .disc{margin:var(--s4) 0 0;font-size:var(--fs-xs);line-height:1.5;color:var(--on-dark-2)}
   .offs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
   .off{font-style:normal;padding:clamp(20px,2vw,28px);border-radius:var(--r-lg);background:rgba(255,255,255,.06);border:1px solid var(--line-dark);display:flex;flex-direction:column}
   .off h3{display:flex;align-items:center;gap:10px;font:600 1.15rem/1.2 var(--f-display);color:#fff;margin-bottom:12px}
@@ -72,7 +78,11 @@ const year = new Date().getFullYear();
   .lg a:hover{color:var(--green-bright)}
   .bottom{display:grid;grid-template-columns:auto 1fr;align-items:start;gap:var(--s5) var(--s7);padding-top:var(--s6)}
   .bottom .lg{grid-column:1/-1}
-  .legal{margin:0;font-size:var(--fs-xs);line-height:1.6;color:var(--on-dark-2);max-width:70ch}
+  .legal{margin:0;font-size:var(--fs-xs);line-height:1.6;color:var(--on-dark-2);max-width:78ch}
+  .legal p{margin:0 0 8px}
+  .legal p:last-child{margin:0}
+  .legal a{color:var(--on-dark-2)}
+  .legal a:hover{color:var(--green-bright)}
   .lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:var(--fs-xs)}
   .lg span{color:var(--on-dark-2)}
   @media (max-width:1000px){.top{grid-template-columns:1fr;align-items:start}.bottom{grid-template-columns:1fr}}

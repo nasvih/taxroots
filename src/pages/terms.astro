@@ -1,12 +1,13 @@
 ---
 import LegalPage from '../components/company/LegalPage.astro';
-import { SITE } from '../data/site';
+import { SITE, PARTNER } from '../data/site';
 const toc = [
   { id: 'about', label: 'About these terms' },
-  { id: 'service', label: 'What we do' },
+  { id: 'roles', label: 'Who does what' },
+  { id: 'service', label: 'The service' },
   { id: 'you', label: 'What you do' },
-  { id: 'agent', label: 'Agent link + passwords' },
-  { id: 'fee', label: 'Our fee' },
+  { id: 'agent', label: 'Agent authorisation + passwords' },
+  { id: 'fee', label: 'Service fee' },
   { id: 'cooling', label: '14-day cooling-off' },
   { id: 'ending', label: 'Ending the engagement' },
   { id: 'liability', label: 'Liability' },
@@ -16,66 +17,75 @@ const toc = [
 ];
 ---
 <LegalPage
-  title="Terms of engagement"
-  h1="Terms of engagement"
-  crumb="Terms of engagement"
-  description="TaxRoots' draft terms of engagement for Irish tax refund claims: what we do, our 6% service charge, no refund no fee, and your 14-day cooling-off."
-  lede="The plain-English terms that apply when you ask TaxRoots to review your tax and claim refunds from Revenue on your behalf."
+  title="Terms & Conditions"
+  h1="Terms & Conditions"
+  crumb="Terms & Conditions"
+  updated="4 December 2026"
+  description="TaxRoots Terms & Conditions for PAYE tax refund claims: who does what, our 6% + VAT service fee (7.38% incl. VAT), no refund no fee, and your 14-day cooling-off."
+  lede="The plain-English terms that apply when you use TaxRoots to arrange a PAYE tax refund claim, with the professional tax work carried out by our professional services partner."
   toc={toc}
 >
   <h2 id="about">1. About these terms</h2>
-  <p>These terms apply between you and {SITE.legal}, a private company limited by shares registered in Ireland (CRO {SITE.cro}), registered office {SITE.address}. Before we start any work we will send you an <strong>engagement letter</strong> confirming the services and the fee. If anything in the engagement letter differs from this page, the engagement letter applies.</p>
+  <p>These terms apply between you and {SITE.legal}, a private company limited by shares registered in Ireland (CRO {SITE.cro}, VAT {SITE.vat}), registered office {SITE.address}. {SITE.legal} is the company you contract with. Before any work starts we will send you an <strong>engagement letter</strong> confirming the services and the fee. If anything in the engagement letter differs from this page, the engagement letter applies.</p>
+  <p>TaxRoots is independent of the Revenue Commissioners. Information on our website is general information, not personal tax advice.</p>
 
-  <h2 id="service">2. What we do</h2>
+  <h2 id="roles">2. Who does what</h2>
   <ul>
-    <li>Review your Revenue record for the open tax years (currently 2022, 2023, 2024 and 2025) and the credits and reliefs that may apply to you.</li>
-    <li>Tell you what we find, including any year where a review might show tax owed, <strong>before</strong> anything is filed.</li>
-    <li>Prepare and file the claims you approve with Revenue and deal with Revenue's questions about them.</li>
-    <li>Keep you updated until Revenue issues its Statement of Liability.</li>
+    <li><strong>{SITE.legal}</strong> manages your customer engagement, administrative coordination and the collection of your information, and issues invoices and collects the service fee.</li>
+    <li><strong>{PARTNER.name}</strong> (Revenue Agent TAIN: {PARTNER.tain}), our professional services partner, carries out the professional tax work: tax assessments, calculations, return preparation and submissions to Revenue, subject to your authorisation.</li>
   </ul>
-  <p>We cannot promise a refund or a particular amount. Revenue decides every claim. For self-assessed (Form 11) clients, landlords and non-resident clients, the scope of work is agreed with you in writing before we start.</p>
 
-  <h2 id="you">3. What you do</h2>
+  <h2 id="service">3. The service</h2>
+  <ul>
+    <li>We collect your details and supporting information and pass them to {PARTNER.short}.</li>
+    <li>{PARTNER.short} reviews your Revenue record for the open tax years (currently 2022, 2023, 2024 and 2025) and the credits and reliefs that may apply to you.</li>
+    <li>You are told what is found, including any year where a review might show tax owed, <strong>before</strong> anything is submitted.</li>
+    <li>{PARTNER.short} prepares and submits the claims you approve to Revenue and deals with Revenue's questions about them.</li>
+    <li>We keep you updated until Revenue issues its Statement of Liability.</li>
+  </ul>
+  <p>No one can promise a refund or a particular amount. Revenue decides every claim. For self-assessed (Form 11) clients, landlords and non-resident clients, the scope of work is agreed with you in writing before work starts.</p>
+
+  <h2 id="you">4. What you do</h2>
   <ul>
     <li>Give us accurate and complete information, and tell us about all your income.</li>
     <li>Keep receipts and records for your claims (for example rent and medical receipts) for six years.</li>
-    <li>Approve or reject the claims we propose before we file them.</li>
+    <li>Approve or reject the proposed claims before they are submitted.</li>
   </ul>
   <p>Under Irish tax law you remain legally responsible for any claim made on your behalf.</p>
 
-  <h2 id="agent">4. The agent link and your passwords</h2>
-  <p>To act for you, we send an agent link request through Revenue. You approve it in your own myAccount (MyEnquiries, then "Agent-Client Link"), or by signing Revenue's Form PAYE A1 if you are not registered for myAccount.</p>
-  <p><strong>We will never ask for your myAccount or ROS password.</strong> You can remove us as your agent in myAccount at any time.</p>
+  <h2 id="agent">5. Agent authorisation and your passwords</h2>
+  <p>For {PARTNER.short} to act for you with Revenue, <strong>you authorise {PARTNER.name} (TAIN {PARTNER.tain}) as your agent</strong>. You approve the agent link in your own myAccount (MyEnquiries, then "Agent-Client Link"), or by signing Revenue's Form PAYE A1 if you are not registered for myAccount. TaxRoots itself is not your Revenue agent.</p>
+  <p><strong>No one will ever ask for your myAccount or ROS password.</strong> You can remove {PARTNER.short} as your agent in myAccount at any time.</p>
 
-  <h2 id="fee">5. Our fee</h2>
+  <h2 id="fee">6. Service fee</h2>
   <ul>
-    <li>Our fee is a <strong>service charge of 6% of the refund</strong> Revenue pays you. It is confirmed in writing in your engagement letter before we do any work.</li>
-    <li><strong>VAT</strong> is charged separately on the service charge and is not included in the 6%.</li>
-    <li><strong>No refund, no fee.</strong> If we do not secure a refund, you pay nothing.</li>
-    <li>Revenue pays any refund <strong>directly into your own bank account</strong> (or by cheque). Refunds can no longer be paid into an agent's account. Our 6% service charge is payable only after you receive the refund; we then send you an invoice.</li>
-    <li>How to pay is set out in your engagement letter before we start.</li>
+    <li>Our PAYE tax refund service fee is <strong>6% of the refund</strong> Revenue pays you, plus VAT at 23%, which is <strong>{SITE.feeTotal}% including VAT</strong>. It is confirmed in writing in your engagement letter before any work starts.</li>
+    <li><strong>Example:</strong> on a €1,000 refund the service fee is €60, VAT is €13.80, the total is €73.80, and you keep €926.20.</li>
+    <li><strong>No refund, no fee.</strong> If no refund is secured, you pay nothing.</li>
+    <li>Revenue pays any refund <strong>directly into your own bank account</strong> (or by cheque). Refunds can no longer be paid into an agent's account. {SITE.legal} invoices you only after you receive the refund.</li>
+    <li>How to pay is set out in your engagement letter before work starts.</li>
   </ul>
   <p>You can always claim credits and reliefs yourself, free of charge, through Revenue's myAccount.</p>
 
-  <h2 id="cooling">6. Your 14-day cooling-off period</h2>
+  <h2 id="cooling">7. Your 14-day cooling-off period</h2>
   <p>Because you engage us online or by phone, you have the right to cancel within <strong>14 days</strong> of the day the contract is made, without giving a reason and without charge, under Irish consumer law (the Consumer Rights Act 2022).</p>
   <ul>
     <li>To cancel, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with your name and a short statement that you wish to cancel.</li>
     <li>If you ask us to start work during the 14 days, we will ask you to confirm that request. If you then cancel, you may have to pay a proportionate amount for work already done. If the service is fully performed within the 14 days at your express request, you may lose the right to cancel.</li>
   </ul>
 
-  <h2 id="ending">7. Ending the engagement</h2>
-  <p>After the cooling-off period you can end the engagement at any time by telling us in writing and removing us as your agent in myAccount. A fee is due only on refunds already secured from claims we filed before you ended the engagement. We may end the engagement if information provided is false or incomplete, or if we can no longer act for you.</p>
+  <h2 id="ending">8. Ending the engagement</h2>
+  <p>After the cooling-off period you can end the engagement at any time by telling us in writing and removing {PARTNER.short} as your agent in myAccount. A fee is due only on refunds already secured from claims submitted before you ended the engagement. We may end the engagement if information provided is false or incomplete, or if we can no longer act for you.</p>
 
-  <h2 id="liability">8. Our liability</h2>
-  <p>We will carry out the work with reasonable care and skill. We are not responsible for Revenue's decisions or delays, or for losses caused by information you give us that is wrong or incomplete. Nothing in these terms limits liability that cannot be limited by law, or your statutory rights as a consumer.</p>
+  <h2 id="liability">9. Liability</h2>
+  <p>The work will be carried out with reasonable care and skill. We are not responsible for Revenue's decisions or delays, or for losses caused by information you give us that is wrong or incomplete. Nothing in these terms limits liability that cannot be limited by law, or your statutory rights as a consumer.</p>
 
-  <h2 id="data">9. Your data</h2>
-  <p>We use your personal data as set out in our <a href="/privacy/">privacy notice</a>.</p>
+  <h2 id="data">10. Your data</h2>
+  <p>We use your personal data, and share it with {PARTNER.short} to deliver the service, as set out in our <a href="/privacy/">Privacy Policy</a>.</p>
 
-  <h2 id="complaints">10. Complaints</h2>
+  <h2 id="complaints">11. Complaints</h2>
   <p>If something goes wrong, please tell us. Our <a href="/complaints/">complaints procedure</a> explains how we handle it.</p>
 
-  <h2 id="law">11. Governing law</h2>
+  <h2 id="law">12. Governing law</h2>
   <p>These terms are governed by the law of Ireland, and the Irish courts have jurisdiction.</p>
 </LegalPage>

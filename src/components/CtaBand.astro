@@ -2,8 +2,8 @@
 // Indigo call-to-action band that grows from an inset card to full bleed on scroll.
 import Button from './Button.astro';
 import { CTA } from '../data/site';
-interface Props { title?: string; text?: string; photo?: string }
-const { title = 'Ready to see what you are owed?', text = 'Tell us a little about your last four years. We check every credit and relief, file the claim with Revenue and keep you posted until the money lands.', photo = '' } = Astro.props;
+interface Props { title?: string; text?: string; photo?: string; note?: string }
+const { title = 'Ready to see what you are owed?', text = 'Tell us a little about your last four years. We coordinate your claim: our professional services partner reviews every credit and relief and submits it to Revenue with your authorisation, and we keep you posted until the money lands.', photo = '', note = '' } = Astro.props;
 ---
 <section class="ctab band sd-band">
   <div class="wrap ctab-in">
@@ -13,6 +13,7 @@ const { title = 'Ready to see what you are owed?', text = 'Tell us a little abou
       <div class="btns rv" data-delay="150">
         <Button href={CTA.href} variant="green">{CTA.label}</Button>
       </div>
+      {note && <p class="note-s rv">{note}</p>}
     </div>
     {photo && <figure class="pic rv rv-i"><img src={`/photos/${photo}`} alt="" loading="lazy" /></figure>}
   </div>
@@ -23,6 +24,7 @@ const { title = 'Ready to see what you are owed?', text = 'Tell us a little abou
   .ctab-in:not(:has(figure)){grid-template-columns:1fr;max-width:900px}
   h2{font-size:var(--fs-display);line-height:1.05;letter-spacing:-.03em;margin-bottom:var(--s5)}
   .lede{margin-bottom:var(--s6)}
+  .note-s{margin:var(--s5) 0 0;font-size:var(--fs-sm);opacity:.8}
   figure{aspect-ratio:1;border-radius:50%;margin:0}
   @media (max-width:860px){.ctab-in{grid-template-columns:1fr}figure{max-width:320px}}
 </style>

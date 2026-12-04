@@ -10,25 +10,28 @@ import Claims from '../components/home/Claims.astro';
 import WhoWeHelp from '../components/home/WhoWeHelp.astro';
 import Steps from '../components/home/Steps.astro';
 import Testimonials from '../components/home/Testimonials.astro';
-import { SITE, taxYears } from '../data/site';
+import { SITE, PARTNER, taxYears } from '../data/site';
 
 // Open years follow Revenue's four-year rule and roll over each 1 January (see the script below).
 const { current, oldest, newest } = taxYears();
 const yr = (k: 'oldest' | 'newest' | 'current', v: number) => `<span data-yr="${k}">${v}</span>`;
 
 const faqs = [
+  { q: 'Who handles my tax refund claim?', a: `Professional tax assessments, calculations, return preparation and Revenue submissions are undertaken by ${PARTNER.name} (Revenue Agent TAIN: ${PARTNER.tain}), subject to the necessary client authorisation.` },
+  { q: 'What does TaxRoots do?', a: 'TaxRoots manages customer engagement, administrative coordination, information collection, invoicing and service fee collection.' },
+  { q: 'Who receives my tax refund?', a: 'Your PAYE tax refund is paid directly by Revenue into your own bank account. TaxRoots collects only the agreed service fee.' },
+  { q: 'Is TaxRoots part of Revenue?', a: 'No. TaxRoots Limited is an independent Irish company and is not affiliated with Revenue.' },
+  { q: 'What do you charge?', a: `${SITE.feeLine} ${SITE.feeExample}` },
   { q: 'How far back can I claim?', a: `Four years. Right now that means ${yr('oldest', oldest)} to ${yr('newest', newest)}. Claims for ${yr('oldest', oldest)} must be made by 31 December ${yr('current', current)}, or Revenue can’t repay them.` },
-  { q: 'Can’t I do this myself for free?', a: 'Yes. Revenue’s myAccount lets you claim credits and reliefs at no cost. We do the work for you, check every open year and every relief that applies, and deal with Revenue if questions come up.' },
-  { q: 'Will you need my myAccount password?', a: 'No, never. Revenue advises against sharing it, and we don’t need it. You approve our agent request inside your own myAccount.' },
-  { q: 'What do you charge?', a: SITE.feeLine },
-  { q: 'How does my refund get paid?', a: 'Revenue pays it straight into the bank account on your Revenue record, or by cheque if there’s no account. Since the start of 2026, refunds can’t be paid into an agent’s account.' },
-  { q: 'What if I owe tax instead?', a: 'Sometimes a review shows an underpayment, for example from a second job or extra income. We check first and tell you before anything is filed. Revenue usually collects underpayments by reducing your tax credits over up to four years.' },
+  { q: 'Can’t I do this myself for free?', a: 'Yes. Revenue’s myAccount lets you claim credits and reliefs at no cost. With TaxRoots, our professional services partner checks every open year and every relief that applies, and handles any Revenue follow-up for you.' },
+  { q: 'Will you need my myAccount password?', a: `No, never. Revenue advises against sharing it, and neither TaxRoots nor ${PARTNER.short} needs it. You authorise ${PARTNER.short} as your agent inside your own myAccount.` },
+  { q: 'What if I owe tax instead?', a: 'Sometimes a review shows an underpayment, for example from a second job or extra income. You’re told before anything is submitted. Any return you’re required to file still has to be filed, whether it shows a refund or tax owed. Revenue usually collects underpayments by reducing your tax credits over up to four years.' },
   { q: 'I’ve left Ireland. Can you still help?', a: 'Yes. You may be owed tax for the year you left and for earlier years that are still open.' },
 ];
 ---
 <Base
   title="Tax Refund Ireland: Claim Back Your PAYE Tax | TaxRoots"
-  description="Get More Back with TaxRoots. Paid too much tax in Ireland? We review four years of your PAYE record and claim missed reliefs. Only 6% service charge."
+  description="Get More Back with TaxRoots. Paid too much tax in Ireland? Our professional services partner reviews four years of your PAYE record for missed reliefs. 6% + VAT (7.38% incl. VAT), no refund, no fee."
 >
   <Hero />
   <Deadline />
@@ -42,7 +45,7 @@ const faqs = [
     <div class="wrap faq-in">
       <div class="faq-l">
         <h2 id="faq-h" class="split">Questions people ask first</h2>
-        <p class="lede rv">Straight answers about how refunds work in Ireland and what we do for you.</p>
+        <p class="lede rv">Straight answers about how refunds work in Ireland and who does what.</p>
       </div>
       <Faq items={faqs} />
     </div>
@@ -52,12 +55,12 @@ const faqs = [
     <div class="wrap lead-in">
       <div class="lead-l">
         <p class="tag rv">Free check</p>
-        <h2 id="lead-h" class="split">Not sure where to start? <span class="hl">Ask us to look.</span></h2>
-        <p class="lede rv">Leave your details and we’ll get back to you about what you could claim, and which years are still open for you.</p>
+        <h2 id="lead-h" class="split">Not sure where to start? <span class="hl">Let us help.</span></h2>
+        <p class="lede rv">Leave your details with TaxRoots, and we will coordinate an initial review with our professional services partner to identify potential tax refund opportunities.</p>
         <ul class="checks stg">
-          <li>No obligation: we tell you what we find before anything is filed</li>
-          <li>Personal or business tax: tell us what you need and we’ll point you to the right service</li>
-          <li>We reply on WhatsApp, so you can keep everything in one chat</li>
+          <li>No obligation: understand your options before proceeding</li>
+          <li>Personal or business tax: we connect you with the appropriate professional services</li>
+          <li>Convenient customer support through WhatsApp</li>
         </ul>
       </div>
       <div class="lead-card rv rv-r">

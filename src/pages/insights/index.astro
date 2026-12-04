@@ -4,7 +4,7 @@ import CtaBand from '../../components/CtaBand.astro';
 import Arrow from '../../components/Arrow.astro';
 import Button from '../../components/Button.astro';
 import { ARTICLES, TAGS, fmtDate } from '../../data/articles';
-import { SITE } from '../../data/site';
+import { SITE, PARTNER } from '../../data/site';
 
 // Taxpert-style listing: 1 featured, 3 text teasers, 2 photo cards (+ free-check card). No duplicates.
 const [featured, ...rest] = ARTICLES;
@@ -92,7 +92,7 @@ const ld = [
         <aside class="est band" aria-label="Free check">
           <p class="est-k">Free check</p>
           <p class="est-t">Not sure what you could be owed?</p>
-          <p class="est-p">Tell us a little about you and we’ll look at every year that’s still open for you. No obligation.</p>
+          <p class="est-p">Tell us a little about you and we’ll arrange a review of every year that’s still open for you. No obligation.</p>
           <Button href="/#check" variant="white" size="sm">Ask us to check</Button>
         </aside>
       </div>
@@ -101,7 +101,7 @@ const ld = [
     </div>
   </section>
 
-  <CtaBand title="Don’t leave your money with Revenue." text="We check every credit and relief across your four open years, file the returns and keep you posted until Revenue pays you directly." />
+  <CtaBand title="Don’t leave your money with Revenue." text="We coordinate your claim across your four open years: our professional services partner reviews every credit and relief and submits the returns with your authorisation, and Revenue pays any refund directly into your own bank account." note={`${PARTNER.disclosure} ${SITE.fee}`} />
 </Base>
 
 <script>

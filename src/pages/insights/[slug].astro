@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import Button from '../../components/Button.astro';
 import { ARTICLES, SOURCES, LAST_CHECKED, LAST_CHECKED_ISO, fmtDate, withToc, type Article } from '../../data/articles';
-import { SITE, SERVICE_LINKS, SERVICES, CTA } from '../../data/site';
+import { SITE, SERVICE_LINKS, SERVICES, CTA, PARTNER } from '../../data/site';
 
 export function getStaticPaths() {
   return ARTICLES.map((article, i) => ({
@@ -97,8 +97,9 @@ const ld = [
 
       <div class="inline-cta">
         <div>
-          <p class="ic-t">Want us to check your four open years?</p>
-          <p class="ic-p">Tell us a little about you and we’ll take it from there. {SITE.fee}</p>
+          <p class="ic-t">Want your four open years reviewed?</p>
+          <p class="ic-p">Tell us a little about you and we’ll coordinate your claim from there. {SITE.fee}</p>
+          <p class="ic-p ic-d">{PARTNER.disclosure}</p>
         </div>
         <div class="btns">
           <Button href={CTA.href} size="sm">{CTA.label}</Button>
@@ -219,6 +220,7 @@ const ld = [
   .inline-cta{margin-top:var(--s6);display:flex;flex-wrap:wrap;gap:var(--s5);align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(22px,2.4vw,32px)}
   .ic-t{font:600 var(--fs-h3)/1.25 var(--f-display);color:var(--ink);margin:0 0 6px;letter-spacing:-.01em}
   .ic-p{margin:0;font-size:var(--fs-sm)}
+  .ic-d{margin-top:6px;color:var(--ink-2,inherit);opacity:.8}
 
   .rel-h{font-size:var(--fs-h2);margin-bottom:var(--s6);max-width:18ch}
   .rel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--s5)}

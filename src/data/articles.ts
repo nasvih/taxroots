@@ -135,7 +135,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <p>Have your receipts, rent details and landlord’s information to hand before you start. Revenue’s ${a('S34', 'emergency tax refund guide')} walks through the same myAccount steps.</p>
 
 <h2>Prefer someone else to do it?</h2>
-<p>TaxRoots can review all four open years for you, check every credit and relief, file the returns and keep you posted until Revenue pays. We’ll tell you what we find before anything is filed, including the rare case where a review shows tax owed.</p>
+<p>TaxRoots can coordinate a claim for all four open years. Our professional services partner, Clear Vision, reviews every credit and relief and, with your authorisation, submits the returns to Revenue, and we keep you posted until Revenue pays any refund into your own bank account. You’ll hear what the review finds before anything is submitted, including the rare case where it shows tax owed.</p>
 <div class="note"><strong>Don’t leave it to Christmas week.</strong> Revenue gets very busy in December, and it can take time to find old receipts or your landlord’s details. Starting now gives you room to get it right.</div>
 `,
   },
@@ -208,7 +208,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <h2>How far back can I go?</h2>
 <p>Four years. Right now that’s 2022, 2023, 2024 and 2025, but <strong>2022 closes on 31 December 2026</strong>. For 2026 you can add the credit in-year in myAccount ("Manage your tax 2026", then "Add new credits") or claim it on your 2026 return from January.</p>
 <p>The credit runs to 2028 (${a('S8', 'Revenue overview')}), and Budget 2027 announced the increase for 2027 shown above (${a('S6', 'Citizens Information')}).</p>
-<p>TaxRoots can check every open year for you and claim the credit alongside anything else you’re due.</p>
+<p>TaxRoots can coordinate a review of every open year for you, with our professional services partner, Clear Vision, claiming the credit alongside anything else you’re due.</p>
 `,
   },
   {
@@ -270,7 +270,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 
 <h2>How to claim</h2>
 <p>Add it to your Income Tax Return for each year in myAccount. Enter the allowable amount (after the 30%), not your total bills, and keep the bills in case Revenue asks to see them.</p>
-<p>TaxRoots can work this out for every open year and claim it alongside your other credits. Remember that <strong>2022 closes on 31 December 2026</strong>.</p>
+<p>TaxRoots can coordinate this for every open year, with our professional services partner, Clear Vision, working it out and claiming it alongside your other credits. Remember that <strong>2022 closes on 31 December 2026</strong>.</p>
 `,
   },
   {
@@ -330,7 +330,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 
 <h2>What should I do now?</h2>
 <p>Most of these changes will be applied automatically through your Tax Credit Certificate in January, but it’s worth checking it in myAccount once it’s issued, especially if you rent, care for someone at home or have a second income in the household.</p>
-<p>The Budget doesn’t change what you’re owed for past years. <strong>2022 claims close on 31 December 2026</strong>, and 2023 to 2025 are still open. TaxRoots can review your open years before the deadline and help make sure you’re set up properly for 2027.</p>
+<p>The Budget doesn’t change what you’re owed for past years. <strong>2022 claims close on 31 December 2026</strong>, and 2023 to 2025 are still open. Before the deadline, TaxRoots can coordinate a review of your open years by our professional services partner, Clear Vision, and help make sure you’re set up properly for 2027.</p>
 `,
   },
   {
@@ -390,7 +390,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 
 <h2>How to claim</h2>
 <p>The old Med 1 form has been withdrawn. You now claim on your Income Tax Return in myAccount, either after the year ends or in real time during the year (${a('S17', 'how to claim')}). Each year is claimed separately, and you can go back four years. <strong>2022 closes on 31 December 2026.</strong></p>
-<p>TaxRoots can gather your health costs for each open year and claim them alongside everything else you’re due.</p>
+<p>TaxRoots can gather your health costs for each open year, and our professional services partner, Clear Vision, can claim them alongside everything else you’re due.</p>
 `,
   },
   {
@@ -443,7 +443,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <p>If you’ve left Ireland during a year, you may also be owed tax, because you get a full year’s credits against part-year income (${a('S35', 'Revenue: leaving Ireland')}).</p>
 
 <h2>Remember the four-year limit</h2>
-<p>Refunds can only be claimed for the last four years, and claims for 2022 must be made by <strong>31 December 2026</strong> (${a('S7', 'four-year rule')}). TaxRoots can check every open year for emergency tax, missing credits and USC overpayments, and claim back what you’re owed.</p>
+<p>Refunds can only be claimed for the last four years, and claims for 2022 must be made by <strong>31 December 2026</strong> (${a('S7', 'four-year rule')}). TaxRoots can coordinate a review of every open year by our professional services partner, Clear Vision, checking for emergency tax, missing credits and USC overpayments and claiming back what you’re owed.</p>
 `,
   },
   {
@@ -508,7 +508,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <li><strong>This year:</strong> add it in myAccount under "Manage your tax 2026" and it’s spread across your remaining paydays.</li>
 <li><strong>Past years:</strong> file an Income Tax Return for each year in myAccount and add the expense there.</li>
 </ul>
-<p>Revenue’s ${a('S7', 'four-year rule')} means <strong>2022 closes on 31 December 2026</strong>. TaxRoots can check your role against the list for every open year and claim it with your other credits. If you’d like us to look, <a href="/#check">ask us for a free check</a>.</p>
+<p>Revenue’s ${a('S7', 'four-year rule')} means <strong>2022 closes on 31 December 2026</strong>. TaxRoots can coordinate this, with our professional services partner, Clear Vision, checking your role against the list for every open year and claiming it with your other credits. If you’d like a review, <a href="/#check">ask us for a free check</a>.</p>
 `,
   },
   {
@@ -562,7 +562,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 
 <h2>How to claim</h2>
 <p>Claim on your Income Tax Return in myAccount for the year you paid the fees (Form IT31 is the paper option). Keep the college receipts. You can go back four years, and <strong>2022 closes on 31 December 2026</strong> (${a('S7', 'four-year rule')}).</p>
-<p>TaxRoots can work out whether you’re due anything for each open year and add it to the rest of your claim. <a href="/#check">Ask us for a free check</a>.</p>
+<p>TaxRoots can coordinate a review by our professional services partner, Clear Vision to work out whether you’re due anything for each open year and add it to the rest of your claim. <a href="/#check">Ask us for a free check</a>.</p>
 `,
   },
   {
@@ -615,7 +615,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 </ul>
 
 <h2>Already left?</h2>
-<p>You can still claim from abroad. The four-year rule applies, so a 2022 departure must be claimed by <strong>31 December 2026</strong> (${a('S7', 'four-year rule')}). TaxRoots can handle the claim for you, wherever you are now. Our fee is 6% of the refund plus VAT, paid only after the refund arrives. <a href="/#check">Ask us for a free check</a>.</p>
+<p>You can still claim from abroad. The four-year rule applies, so a 2022 departure must be claimed by <strong>31 December 2026</strong> (${a('S7', 'four-year rule')}). TaxRoots can coordinate the claim for you, wherever you are now, with our professional services partner, Clear Vision, preparing and submitting it with your authorisation. Our service fee is 6% plus VAT, 7.38% of the refund including VAT at 23%, paid only after you receive your refund. No refund, no fee. <a href="/#check">Ask us for a free check</a>.</p>
 `,
   },
   {
@@ -625,7 +625,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
     description: 'Most PAYE reviews in Ireland end in a refund, but some show tax owed. Why underpayments happen, how Revenue collects them interest-free, and what you can do.',
     tag: 'Guide',
     date: '2026-11-14',
-    excerpt: 'Most reviews end in a refund, but not all. Why some people owe tax, how Revenue collects it, and why we tell you before anything is filed.',
+    excerpt: 'Most reviews end in a refund, but not all. Why some people owe tax, how Revenue collects it, and why you hear what a review finds before anything is filed.',
     photo: 'about-calculator-paperwork.jpg',
     alt: 'Close-up of a calculator and pen on handwritten paperwork',
     related: ['paye-tax-review', 'personal-tax-returns'],
@@ -656,13 +656,13 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <p>Source: ${a('S55', 'Revenue: what to do if you have underpaid tax')}. Spreading it over four years usually means a small reduction on each payslip rather than one big bill.</p>
 
 <h2>Refund in one year, tax owed in another?</h2>
-<p>It happens. A review across four years might show a refund for 2023 and an underpayment for 2024. Revenue can use a refund to clear tax you owe, so the end result is the net position. That’s why we look at all your open years together rather than cherry-picking.</p>
+<p>It happens. A review across four years might show a refund for 2023 and an underpayment for 2024. Revenue can use a refund to clear tax you owe, so the end result is the net position. That’s why a good review looks at all your open years together rather than cherry-picking.</p>
 
 <h2>Should I just not file?</h2>
 <p>Leaving a year unfiled doesn’t make tax that’s due go away. Revenue reviews PAYE records itself and can raise an underpayment for a year you never looked at, generally within the same four-year window that applies to refunds (${a('S7', 'four-year rule')}). It’s usually better to know where you stand and deal with it on your terms.</p>
 
 <h2>How TaxRoots handles it</h2>
-<p>When we review your tax, we tell you what we find before anything is filed, including the rare case where a year shows tax owed. You decide what happens next. And if there’s no refund, there’s no fee. If you’d like us to take a look, <a href="/#check">ask us for a free check</a>.</p>
+<p>When our professional services partner, Clear Vision, reviews your tax, you hear what it finds before anything is filed, including the rare case where a year shows tax owed. You decide what happens next, and nothing is submitted without your authorisation. And if there’s no refund, there’s no fee. If you’d like a review, <a href="/#check">ask us for a free check</a>.</p>
 `,
   },
   {
@@ -712,7 +712,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <p>A company’s first annual return date is <strong>six months after incorporation</strong>. The first return doesn’t need financial statements, but it must be filed within <strong>56 days</strong> of that date and can’t be filed early. From the second return on, financial statements must be attached, and the second return is due no later than 18 months after incorporation (${a('S65', 'CRO: annual return date')}). Late filing brings late fees and can cost the company its audit exemption.</p>
 
 <h2>Want it done for you?</h2>
-<p>TaxRoots helps with company registration, CRO and RBO filings, and getting set up with Revenue, so the first-year deadlines don’t sneak up on you. See <a href="/#services">our services</a> or <a href="/#check">get in touch</a>.</p>
+<p>TaxRoots can coordinate company registration, CRO and RBO filings, and getting set up with Revenue, with our professional services partner, Clear Vision, doing the professional work, so the first-year deadlines don’t sneak up on you. See <a href="/#services">our services</a> or <a href="/#check">get in touch</a>.</p>
 `,
   },
   {
@@ -769,7 +769,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 
 <h2>Changes on the way</h2>
 <p>Revenue has consulted on replacing the current RCT rates with a new withholding system (${a('S62', 'Revenue: eWHT')}). No start date has been confirmed, and today’s 0%, 20% and 35% rates still apply. We’ll update this guide if that changes.</p>
-<p>TaxRoots helps subcontractors and contractors with RCT, VAT and their annual returns. See <a href="/#services">our services</a> or <a href="/#check">get in touch</a>.</p>
+<p>TaxRoots coordinates RCT, VAT and annual return support for subcontractors and contractors, with our professional services partner, Clear Vision, doing the professional work. See <a href="/#services">our services</a> or <a href="/#check">get in touch</a>.</p>
 `,
   },
   {
@@ -822,7 +822,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <p>Keep timesheets, payslips and payroll records. Revenue can ask to see them, and you should hold on to them for at least six years.</p>
 
 <h2>Would you rather hand it over?</h2>
-<p>TaxRoots can register you as an employer and run payroll each pay period: payslips, Revenue submissions and the monthly statement. See <a href="/#services">our services</a> or <a href="/#check">get in touch</a>.</p>
+<p>TaxRoots can coordinate employer registration and payroll each pay period, with our professional services partner, Clear Vision, handling payslips, Revenue submissions and the monthly statement. See <a href="/#services">our services</a> or <a href="/#check">get in touch</a>.</p>
 `,
   },
   {
@@ -879,7 +879,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <p>A contribution paid after the end of a tax year can be treated as paid in that earlier year, as long as you pay it and elect to do so by <strong>31 October</strong> of the following year. The deadline is extended if you file and pay online (${a('S68', 'Revenue: PRSA and AVC')}). It’s a useful option if you have spare money after the year ends and paid 40% tax last year.</p>
 
 <h2>Have you missed relief in past years?</h2>
-<p>If you paid into a PRSA or AVC yourself and never claimed, you may be able to claim back up to four years, as with other reliefs. <strong>2022 closes on 31 December 2026.</strong> TaxRoots can check whether your contributions were relieved for each open year and claim anything missing. <a href="/#check">Ask us for a free check</a>.</p>
+<p>If you paid into a PRSA or AVC yourself and never claimed, you may be able to claim back up to four years, as with other reliefs. <strong>2022 closes on 31 December 2026.</strong> TaxRoots can coordinate a review by our professional services partner, Clear Vision to check whether your contributions were relieved for each open year and claim anything missing. <a href="/#check">Ask us for a free check</a>.</p>
 `,
   },
 ];

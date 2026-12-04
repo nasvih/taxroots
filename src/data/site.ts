@@ -17,10 +17,22 @@ export const SITE = {
   whatsapp: 'https://wa.me/353852281647',  // keep in sync with whatsappNumber
   address: '3 Willow Close, Bishops Island, Watergrasshill, Co. Cork, T56 RF40', // registered office (client confirmed 2026-11-13)
   hours: 'Mon–Fri, 9:00–17:30',            // CONFIRM
-  fee: 'Only 6% service charge. No refund, no fee.', // client confirmed 2026-11-17
-  feePercent: 6,       // client confirmed 2026-11-17: ONLY 6% service charge
-  vatRate: 23,         // Irish standard VAT rate; VAT is charged on top of the 6%, not included in it
-  feeLine: 'No refund, no fee. The tax refund is paid directly into your account by Revenue. Our 6% service charge is payable only after you receive the refund. VAT is charged separately and is not included in the 6%.',
+  fee: 'Only 7.38% including VAT (6% service fee + 23% VAT). No refund, no fee.', // client brief 2026-12-03
+  feePercent: 6,       // client confirmed 2026-11-17: 6% service fee, VAT on top
+  vatRate: 23,         // Irish standard VAT rate on the 6% (client brief 2026-12-03: pending Kaiser's confirmation)
+  feeTotal: '7.38',    // 6 x 1.23, the VAT-inclusive consumer price
+  feeLine: 'Our PAYE tax refund service fee is 6% plus applicable VAT, equivalent to 7.38% including VAT at 23%. No refund, no fee.',
+  feeExample: 'Example: on a €1,000 refund the fee is €60 plus €13.80 VAT, €73.80 in total, and you keep €926.20. Your refund is paid by Revenue into your own bank account, and TaxRoots invoices you only after you receive it.',
+};
+
+// Professional services partner (client brief 2026-12-03). TaxRoots handles customer engagement,
+// coordination, invoicing and fee collection; Clear Vision does the professional tax work.
+export const PARTNER = {
+  name: 'Clear Vision Secretarial Services Limited',
+  short: 'Clear Vision',
+  tain: '73643G',
+  disclosure: 'Professional taxation services delivered by Clear Vision Secretarial Services Limited (Revenue Agent TAIN: 73643G).',
+  footer: 'TaxRoots manages customer engagement, administration, invoicing and service fee collection. Professional accounting, bookkeeping and taxation services are delivered by Clear Vision Secretarial Services Limited (Revenue Agent TAIN: 73643G).',
 };
 
 // Offices, Dublin first (client 2026-11-24). Empty strings are hidden on the site.
@@ -90,9 +102,9 @@ export const CTA = { label: 'Start my claim', href: '/#check' };
 
 export const FOOTER = {
   legal: [
-    { label: 'Privacy notice', href: '/privacy/' },
-    { label: 'Terms of engagement', href: '/terms/' },
-    { label: 'Cookies', href: '/cookies/' },
+    { label: 'Terms & Conditions', href: '/terms/' },
+    { label: 'Privacy Policy', href: '/privacy/' },
+    { label: 'Cookie Policy', href: '/cookies/' },
     { label: 'Complaints', href: '/complaints/' },
   ],
 };

@@ -1,6 +1,6 @@
 ---
 import LegalPage from '../components/company/LegalPage.astro';
-import { SITE } from '../data/site';
+import { SITE, PARTNER } from '../data/site';
 const toc = [
   { id: 'promise', label: 'Our commitment' },
   { id: 'how', label: 'How to complain' },
@@ -18,7 +18,8 @@ const toc = [
   toc={toc}
 >
   <h2 id="promise">1. Our commitment</h2>
-  <p>We will treat every complaint seriously, fairly and in confidence. Making a complaint will never affect how we handle your claim.</p>
+  <p>We will treat every complaint seriously, fairly and in confidence. Making a complaint will never affect how your claim is handled.</p>
+  <p>{SITE.legal} is the company you contract with, so you can bring any complaint about the service to us, including about the professional tax work carried out by our partner {PARTNER.name} (Revenue Agent TAIN: {PARTNER.tain}). Where needed, we will work with {PARTNER.short} to look into it.</p>
 
   <h2 id="how">2. How to complain</h2>
   <ul>
