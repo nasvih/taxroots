@@ -16,17 +16,17 @@ const year = new Date().getFullYear();
           </div>
           <p class="disc rv">{PARTNER.disclosure}</p>
         </div>
-        <div class="offs stg" aria-label="Dublin and Cork">
-          {OFFICES.map((o) => (
-            <address class="off">
-              <h3>{o.city}</h3>
-              {o.address && <p class="adr">{o.address}</p>}
-              <ul class="off-ct">
-                <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
-                {o.phones.map((p) => <li><a href={p.href}>{p.number}</a></li>)}
-              </ul>
-            </address>
-          ))}
+        <div class="offs-w">
+          <p class="offs-intro rv">{SITE.officesIntro}</p>
+          <div class="offs stg" aria-label="Cork and Dublin">
+            {OFFICES.map((o) => (
+              <address class="off">
+                <h3>{o.city}</h3>
+                {o.address && <p class="adr"><span class="k">Address:</span> {o.address}</p>}
+                <p class="off-tel"><span class="k">Tel:</span> {o.phones.map((p, i) => <>{i > 0 && <br />}<a href={p.href}>{p.number}</a></>)}</p>
+              </address>
+            ))}
+          </div>
         </div>
       </div>
       <div class="bottom">
@@ -69,10 +69,11 @@ const year = new Date().getFullYear();
   .off h3{display:flex;align-items:center;gap:10px;font:600 1.15rem/1.2 var(--f-display);color:#fff;margin-bottom:12px}
   .off h3::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--green-bright);flex:none}
   .off .adr{margin:0 0 16px;font-size:var(--fs-sm);line-height:1.55;color:var(--on-dark-2)}
-  .off-ct{list-style:none;margin:auto 0 0;padding:14px 0 0;border-top:1px solid var(--line-dark);display:grid;gap:6px}
-  .off-ct a{color:#fff;font-size:var(--fs-sm);font-weight:600;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap;transition:color .2s}
-  .off-ct li:first-child a{font-weight:500;color:var(--on-dark-2)}
-  .off-ct a:hover{color:var(--green-bright)}
+  .offs-intro{margin:0 0 var(--s4);font:600 var(--fs-body)/1.4 var(--f-display);color:#fff}
+  .off .k{color:#fff;font-weight:600}
+  .off-tel{margin:auto 0 0;padding:14px 0 0;border-top:1px solid var(--line-dark);font-size:var(--fs-sm);line-height:1.7;color:var(--on-dark-2)}
+  .off-tel a{color:#fff;font-weight:600;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap;transition:color .2s}
+  .off-tel a:hover{color:var(--green-bright)}
   .lg{list-style:none;margin:0;padding:0}
   .lg a{color:var(--on-dark-2);text-decoration:none;font-size:var(--fs-sm);transition:color .2s}
   .lg a:hover{color:var(--green-bright)}

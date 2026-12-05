@@ -9,7 +9,6 @@ import Services from '../components/home/Services.astro';
 import Claims from '../components/home/Claims.astro';
 import WhoWeHelp from '../components/home/WhoWeHelp.astro';
 import Steps from '../components/home/Steps.astro';
-import Testimonials from '../components/home/Testimonials.astro';
 import { SITE, PARTNER, taxYears } from '../data/site';
 
 // Open years follow Revenue's four-year rule and roll over each 1 January (see the script below).
@@ -18,9 +17,11 @@ const yr = (k: 'oldest' | 'newest' | 'current', v: number) => `<span data-yr="${
 
 const faqs = [
   { q: 'Who handles my tax refund claim?', a: `Professional tax assessments, calculations, return preparation and Revenue submissions are undertaken by ${PARTNER.name} (Revenue Agent TAIN: ${PARTNER.tain}), subject to the necessary client authorisation.` },
-  { q: 'What does TaxRoots do?', a: 'TaxRoots manages customer engagement, administrative coordination, information collection, invoicing and service fee collection.' },
+  { q: 'What does TaxRoots do?', a: 'TaxRoots manages customer engagement, administrative coordination, invoicing and service fee collection.' },
+  { q: 'What information do you need from me?', a: `Only your name, telephone number, email address and the service you need. With your consent, we share these with ${PARTNER.name}, who will contact you directly to collect your PPS number, supporting documents and the necessary authorisations.` },
   { q: 'Who receives my tax refund?', a: 'Your PAYE tax refund is paid directly by Revenue into your own bank account. TaxRoots collects only the agreed service fee.' },
   { q: 'Is TaxRoots part of Revenue?', a: 'No. TaxRoots Limited is an independent Irish company and is not affiliated with Revenue.' },
+  { q: 'How long does a refund take?', a: 'Refund processing times depend on Revenue.' },
   { q: 'What do you charge?', a: `${SITE.feeLine} ${SITE.feeExample}` },
   { q: 'How far back can I claim?', a: `Four years. Right now that means ${yr('oldest', oldest)} to ${yr('newest', newest)}. Claims for ${yr('oldest', oldest)} must be made by 31 December ${yr('current', current)}, or Revenue can’t repay them.` },
   { q: 'Can’t I do this myself for free?', a: 'Yes. Revenue’s myAccount lets you claim credits and reliefs at no cost. With TaxRoots, our professional services partner checks every open year and every relief that applies, and handles any Revenue follow-up for you.' },
@@ -39,7 +40,6 @@ const faqs = [
   <Claims />
   <WhoWeHelp />
   <Steps />
-  <Testimonials />
 
   <section class="faq-sec sec bg-2" id="faq" aria-labelledby="faq-h">
     <div class="wrap faq-in">

@@ -16,6 +16,8 @@ export const SITE = {
   whatsappNumber: '353852281647',
   whatsapp: 'https://wa.me/353852281647',  // keep in sync with whatsappNumber
   address: '3 Willow Close, Bishops Island, Watergrasshill, Co. Cork, T56 RF40', // registered office (client confirmed 2026-11-13)
+  locationLine: 'Registered office in Cork | Operating from Dublin and Cork, Ireland.', // client wording 2026-12-05
+  officesIntro: 'Registered in Cork and operating from both Cork and Dublin.',
   hours: 'Mon–Fri, 9:00–17:30',            // CONFIRM
   fee: 'Only 7.38% including VAT (6% service fee + 23% VAT). No refund, no fee.', // client brief 2026-12-03
   feePercent: 6,       // client confirmed 2026-11-17: 6% service fee, VAT on top
@@ -31,19 +33,19 @@ export const PARTNER = {
   name: 'Clear Vision Secretarial Services Limited',
   short: 'Clear Vision',
   tain: '73643G',
-  disclosure: 'Professional taxation services delivered by Clear Vision Secretarial Services Limited (Revenue Agent TAIN: 73643G).',
+  disclosure: 'Professional accounting, bookkeeping and taxation services are delivered by Clear Vision Secretarial Services Limited (Revenue Agent TAIN: 73643G).', // client wording 2026-12-05
   footer: 'TaxRoots manages customer engagement, administration, invoicing and service fee collection. Professional accounting, bookkeeping and taxation services are delivered by Clear Vision Secretarial Services Limited (Revenue Agent TAIN: 73643G).',
 };
 
-// Offices, Dublin first (client 2026-11-24). Empty strings are hidden on the site.
+// Offices, Cork (registered office) first (client 2026-12-05). Empty strings are hidden on the site.
 // Phones: the shared main line first, then the office's own line. Labels are not shown on the site.
 export type Phone = { number: string; href: string };
 export type Office = { name: string; city: string; address: string; phones: Phone[] };
 const tel = (n: string) => 'tel:' + n.replace(/[^+\d]/g, '');
 const phone = (number: string): Phone => ({ number, href: tel(number) });
 export const OFFICES: Office[] = [
-  { name: 'Dublin', city: 'Dublin', address: 'Apartment 39, Block B1, The Quarter, Citywest Avenue, Citywest, Co. Dublin, D24 V4PV', phones: [phone(SITE.phone), phone('+353 89 973 4131')] },
   { name: 'Cork', city: 'Cork', address: SITE.address, phones: [phone(SITE.phone), phone('+353 89 499 6722')] },
+  { name: 'Dublin', city: 'Dublin', address: 'Apartment 39, Block B1, The Quarter, Citywest Avenue, Citywest, Co. Dublin, D24 V4PV', phones: [phone(SITE.phone), phone('+353 89 973 4131')] },
 ];
 
 // Tax years. Revenue's four-year rule: the oldest open year is (this year - 4) and its claims close

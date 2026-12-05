@@ -130,7 +130,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 <li>Log in to <strong>myAccount</strong> and open PAYE Services.</li>
 <li>Choose <strong>"Review your tax for the previous 4 years"</strong> and request a Statement of Liability for 2022.</li>
 <li>Select <strong>"Complete Income Tax Return"</strong> and add the credits and reliefs you’re due.</li>
-<li>Check the bank details on your Revenue record. According to ${a('S39', 'Revenue')}, refunds go to that account, usually within three to five working days of the return being processed.</li>
+<li>Check the bank details on your Revenue record. According to ${a('S39', 'Revenue')}, refunds go to that account. Refund processing times depend on Revenue.</li>
 </ol>
 <p>Have your receipts, rent details and landlord’s information to hand before you start. Revenue’s ${a('S34', 'emergency tax refund guide')} walks through the same myAccount steps.</p>
 
@@ -644,7 +644,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
 </ul>
 
 <h2>How you find out</h2>
-<p>When you file an Income Tax Return, Revenue issues a Statement of Liability, usually about five days later, in myAccount under My Documents (${a('S38', 'Revenue: Statement of Liability')}). It shows whether you overpaid, underpaid or got it about right.</p>
+<p>When you file an Income Tax Return, Revenue issues a Statement of Liability in myAccount under My Documents (${a('S38', 'Revenue: Statement of Liability')}). It shows whether you overpaid, underpaid or got it about right.</p>
 
 <h2>How Revenue collects it</h2>
 <div class="tbl rows"><table>
