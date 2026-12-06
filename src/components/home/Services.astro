@@ -1,7 +1,7 @@
 ---
 // The eight services (client PDF, 2026-11-24). Descriptions are the client's wording, verbatim.
 // 01 Personal Tax carries the personal reliefs as plain tags (no pages of their own).
-import { SERVICES, PERSONAL_TAGS } from '../../data/site';
+import { SERVICES, PERSONAL_TAGS, PARTNER } from '../../data/site';
 const [personal, ...rest] = SERVICES;
 ---
 <section class="srv sec bg-2" id="services" aria-labelledby="srv-h">
@@ -11,7 +11,7 @@ const [personal, ...rest] = SERVICES;
         <p class="tag rv">Our services</p>
         <h2 id="srv-h" class="split">Personal and business tax, <span class="hl">made simple.</span></h2>
       </div>
-      <p class="lede rv" data-delay="120">From personal tax refunds to business accounting, TaxRoots connects you with professional services delivered by our accounting and taxation partner, Clear Vision Secretarial Services Limited.</p>
+      <p class="lede rv" data-delay="120">From personal tax refunds to business accounting, TaxRoots connects you with professional services delivered by our accounting and taxation partner, Clear Vision Secretarial Services Limited (Revenue Agent TAIN: {PARTNER.tain}).</p>
     </div>
 
     <ol class="grid">
