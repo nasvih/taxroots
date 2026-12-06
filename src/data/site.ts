@@ -19,7 +19,7 @@ export const SITE = {
   locationLine: 'Registered office in Cork | Operating from Dublin and Cork, Ireland.', // client wording 2026-12-05
   officesIntro: 'Registered in Cork and operating from both Cork and Dublin.',
   hours: 'Mon–Fri, 9:00–17:30',            // CONFIRM
-  fee: 'Only 7.38% including VAT (6% service fee + 23% VAT). No refund, no fee.', // client brief 2026-12-03
+  fee: 'Only 6% service fee (7.38% including VAT at 23%). No refund, no fee.', // client 2026-12-06: lead with 6%
   feePercent: 6,       // client confirmed 2026-11-17: 6% service fee, VAT on top
   vatRate: 23,         // Irish standard VAT rate on the 6% (client brief 2026-12-03: pending Kaiser's confirmation)
   feeTotal: '7.38',    // 6 x 1.23, the VAT-inclusive consumer price
