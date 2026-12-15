@@ -725,7 +725,7 @@ const raw: Omit<Article, 'readingTime'>[] = [
     excerpt: 'Working as a subcontractor in construction? What decides whether 0%, 20% or 35% is taken from your payments, and how to get the tax you’ve had deducted back.',
     photo: 'service-construction-worker.jpg',
     alt: 'Construction worker in hard hat and hi-vis cutting timber on site',
-    related: ['vat-rct', 'personal-tax-returns', 'company-registration'],
+    related: ['vat-rct', 'sole-trader-tax-returns', 'company-registration'],
     sources: ['S59', 'S60', 'S61', 'S62'],
     body: `
 <p>If you do subcontract work in construction, you’ve probably seen RCT taken off a payment. Relevant Contracts Tax is a withholding tax: the main contractor deducts it before paying you and passes it to Revenue. How much they take depends almost entirely on your own tax record.</p>

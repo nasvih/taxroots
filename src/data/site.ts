@@ -58,13 +58,14 @@ export const taxYears = (now = new Date()) => {
 
 export type NavLink = { label: string; href: string };
 
-// The eight services (client PDF, 2026-11-24). All live in the home page #services section.
+// The six services (client PDF 2026-11-24; 06 Sole Trader added 2026-12-15). All live in the home page #services section.
 export const SERVICES = [
   { no: '01', slug: 'personal-tax', title: 'Personal Tax', desc: 'Personal tax returns and eligible tax relief / refund claims.' },
   { no: '02', slug: 'company-registration', title: 'Company Registration & Changes', desc: 'Company incorporation, director changes, registered office address changes, company secretary changes and trading name registration.' },
   { no: '03', slug: 'cro-rbo-compliance', title: 'CRO & RBO Compliance', desc: 'Companies Registration Office filings and Register of Beneficial Ownership submissions.' },
   { no: '04', slug: 'payroll-paye', title: 'Payroll & PAYE', desc: 'Payroll processing, payslips and PAYE administration.' },
   { no: '05', slug: 'vat-rct', title: 'VAT & RCT', desc: 'VAT registration and returns; Relevant Contracts Tax registration and filings.' },
+  { no: '06', slug: 'sole-trader-tax-returns', title: 'Sole Trader Tax Returns', desc: 'Income tax registration, Form 11 tax returns, allowable business expenses, preliminary tax calculations and Revenue filings for sole traders, freelancers and self-employed individuals.' },
 ];
 
 // Personal reliefs we claim (all part of 01 Personal Tax). No pages of their own any more.
