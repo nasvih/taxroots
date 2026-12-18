@@ -30,11 +30,11 @@ export const SITE = {
 // Professional services partner (client brief 2026-12-03). TaxRoots handles customer engagement,
 // coordination, invoicing and fee collection; Clear Vision does the professional tax work.
 export const PARTNER = {
-  name: 'Clear Vision Secretarial Services Limited',
+  name: 'Clear Vision Accounting Services Limited',
   short: 'Clear Vision',
   tain: '73643G',
-  disclosure: 'Professional accounting, bookkeeping and taxation services are delivered by Clear Vision Secretarial Services Limited (Revenue Agent TAIN: 73643G).', // client wording 2026-12-05
-  footer: 'TaxRoots manages customer engagement, administration, invoicing and service fee collection. Professional accounting, bookkeeping and taxation services are delivered by Clear Vision Secretarial Services Limited (Revenue Agent TAIN: 73643G).',
+  disclosure: 'Professional accounting, bookkeeping and taxation services are delivered by Clear Vision Accounting Services Limited (Revenue Agent TAIN: 73643G).', // client wording 2026-12-05
+  footer: 'TaxRoots manages customer engagement, administration, invoicing and service fee collection. Professional accounting, bookkeeping and taxation services are delivered by Clear Vision Accounting Services Limited (Revenue Agent TAIN: 73643G).',
 };
 
 // Offices, Cork (registered office) first (client 2026-12-05). Empty strings are hidden on the site.
