@@ -1,5 +1,6 @@
 # taxroots.ie
 User-agent: *
 Allow: /
+Disallow: /invoice/
 
 Sitemap: https://taxroots.ie/sitemap-index.xml
